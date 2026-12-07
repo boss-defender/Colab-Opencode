@@ -1,0 +1,27 @@
+# ── Local working notes ──────────────────────────────────────────────────────
+next.txt
+work-crush/
+
+# ── Upstream opencode source tree — not published ────────────────────────────
+# Kept locally; the published binary is built from it:
+#   Opencode-cli-colab/new-opencode-cli-for-colab/bin/opencode
+# It is deliberately excluded: it is 135 MB of third-party source, and
+# packages/core/src/plugin/provider/google-ai-plan.ts carries an upstream
+# Google OAuth client ID + client secret that GitHub's push protection blocks.
+Opencode-cli-colab/opencode-dev/
+
+# ── Build artifacts and third-party runtimes — not published ─────────────────
+# bin/opencode is a 260 MB self-contained build. It is excluded because the
+# upstream Google OAuth client ID/secret are compiled into it.
+# work-tools/bun-linux-x64/bun is a 102 MB Bun runtime used only while building;
+# the CLI is self-contained and needs no Bun at runtime.
+Opencode-cli-colab/new-opencode-cli-for-colab/bin/opencode
+Opencode-cli-colab/work-tools/bun-linux-x64/bun
+
+# ── Defaults ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.pyc
+.venv/
